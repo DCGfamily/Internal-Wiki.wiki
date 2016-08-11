@@ -1,0 +1,1 @@
+This is a starting point to comment on ideas around open source development
