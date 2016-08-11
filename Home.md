@@ -3,7 +3,7 @@ This is a shared repository. At the moment, this is a public repo to facilitate 
 #Key Areas of Collaboration
 _Note - these are key projects for DCG, but feel free to add other Wikis for projects you'd like to see more collaboration on_
 
-##Exchange Ecosystem
+**[[Exchange Ecosystem]]**
 
 ##Open Source Application Development
 
